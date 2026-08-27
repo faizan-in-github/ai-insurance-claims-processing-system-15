@@ -1,0 +1,1 @@
+exports.listClaims=(req,res)=>res.json([]);exports.createClaim=(req,res)=>res.status(201).json({});exports.getClaimById=(req,res)=>res.json({});exports.reviewClaim=(req,res)=>res.json({});

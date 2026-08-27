@@ -1,0 +1,1 @@
+exports.getReports=async()=>({type:'claims-summary',totalClaims:0});

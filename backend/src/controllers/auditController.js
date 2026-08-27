@@ -1,0 +1,1 @@
+exports.listAuditLogs=(req,res)=>res.json([]);

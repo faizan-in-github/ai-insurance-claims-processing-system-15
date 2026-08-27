@@ -1,0 +1,1 @@
+exports.listDocuments=(req,res)=>res.json([]);exports.uploadDocument=(req,res)=>res.status(201).json({});

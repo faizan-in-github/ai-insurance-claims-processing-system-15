@@ -1,0 +1,1 @@
+exports.validatePolicy=async(policyNumber)=>({id:'policy-id',policyNumber,status:'active'});

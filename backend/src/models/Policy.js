@@ -1,0 +1,1 @@
+module.exports=(sequelize,DataTypes)=>sequelize.define('Policy',{policyNumber:DataTypes.STRING,status:DataTypes.STRING});

@@ -1,0 +1,1 @@
+import api from './apiClient';export const claimService={list:()=>api.get('/claims'),getById:(id)=>api.get(`/claims/${id}`),create:(d)=>api.post('/claims',d)};

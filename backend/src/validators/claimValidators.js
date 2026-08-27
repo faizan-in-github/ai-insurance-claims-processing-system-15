@@ -1,0 +1,1 @@
+const Joi=require('joi');exports.createClaimSchema=Joi.object({policyNumber:Joi.string().required()});exports.reviewClaimSchema=Joi.object({decision:Joi.string().required()});

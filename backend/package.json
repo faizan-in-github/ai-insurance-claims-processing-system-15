@@ -1,0 +1,1 @@
+{"name":"insurance-claims-backend","main":"src/server.js","scripts":{"dev":"nodemon src/server.js","start":"node src/server.js"}}

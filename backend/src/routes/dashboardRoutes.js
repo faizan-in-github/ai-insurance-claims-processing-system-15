@@ -1,0 +1,1 @@
+const r=require('express').Router();r.get('/summary',(req,res)=>res.json({openClaims:0}));module.exports=r;

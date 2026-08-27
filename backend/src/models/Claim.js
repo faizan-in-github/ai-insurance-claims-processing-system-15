@@ -1,0 +1,1 @@
+module.exports=(sequelize,DataTypes)=>sequelize.define('Claim',{claimNumber:DataTypes.STRING,status:DataTypes.STRING});

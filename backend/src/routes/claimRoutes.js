@@ -1,0 +1,1 @@
+const r=require('express').Router();r.get('/',(req,res)=>res.json([]));r.post('/',(req,res)=>res.status(201).json({}));module.exports=r;

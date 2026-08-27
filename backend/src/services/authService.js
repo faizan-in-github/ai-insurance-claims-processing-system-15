@@ -1,0 +1,1 @@
+exports.login=async()=>({token:'sample',user:{role:'customer'}});

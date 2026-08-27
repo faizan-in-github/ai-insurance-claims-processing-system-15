@@ -1,0 +1,1 @@
+module.exports=(sequelize,DataTypes)=>sequelize.define('AuditLog',{action:DataTypes.STRING,entityType:DataTypes.STRING});

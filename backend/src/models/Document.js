@@ -1,0 +1,1 @@
+module.exports=(sequelize,DataTypes)=>sequelize.define('Document',{fileName:DataTypes.STRING,filePath:DataTypes.STRING});

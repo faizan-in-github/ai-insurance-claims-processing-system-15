@@ -1,0 +1,1 @@
+import ReportFilters from '../../components/reports/ReportFilters';export default function ReportsPage(){return <ReportFilters />; }

@@ -1,0 +1,1 @@
+module.exports=(sequelize,DataTypes)=>sequelize.define('FraudScore',{score:DataTypes.INTEGER,riskLevel:DataTypes.STRING});

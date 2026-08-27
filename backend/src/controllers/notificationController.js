@@ -1,0 +1,1 @@
+exports.listNotifications=(req,res)=>res.json([]);exports.markAsRead=(req,res)=>res.json({});

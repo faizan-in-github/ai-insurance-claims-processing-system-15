@@ -1,0 +1,1 @@
+import api from './apiClient';export const reportService={list:(p)=>api.get('/reports',{params:p})};

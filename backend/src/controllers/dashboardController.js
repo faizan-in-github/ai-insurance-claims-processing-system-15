@@ -1,0 +1,1 @@
+exports.getSummary=(req,res)=>res.json({openClaims:0,pendingReview:0,highRiskClaims:0});

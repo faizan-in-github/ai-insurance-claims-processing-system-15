@@ -1,0 +1,1 @@
+const r=require('express').Router();r.get('/claims',(req,res)=>res.json([]));r.get('/claims/:claimId',(req,res)=>res.json({}));r.post('/claims/:claimId/score',(req,res)=>res.status(201).json({}));module.exports=r;

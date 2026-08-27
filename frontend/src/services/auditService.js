@@ -1,0 +1,1 @@
+import api from './apiClient';export const auditService={list:()=>api.get('/audit-logs')};

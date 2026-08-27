@@ -1,0 +1,1 @@
+module.exports=(sequelize,DataTypes)=>sequelize.define('Notification',{message:DataTypes.STRING,isRead:DataTypes.BOOLEAN});

@@ -1,0 +1,1 @@
+import api from './apiClient';export const userService={list:()=>api.get('/users'),create:(d)=>api.post('/users',d),update:(id,d)=>api.patch(`/users/${id}`,d)};

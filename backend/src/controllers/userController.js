@@ -1,0 +1,1 @@
+exports.listUsers=(req,res)=>res.json([]);exports.createUser=(req,res)=>res.status(201).json({});exports.updateUser=(req,res)=>res.json({});

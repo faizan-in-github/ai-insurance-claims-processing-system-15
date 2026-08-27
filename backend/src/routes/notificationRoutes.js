@@ -1,0 +1,1 @@
+const r=require('express').Router();r.get('/',(req,res)=>res.json([]));r.patch('/:id/read',(req,res)=>res.json({}));module.exports=r;

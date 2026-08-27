@@ -1,0 +1,1 @@
+export default function DocumentList(){return <ul><li>No documents</li></ul>; }

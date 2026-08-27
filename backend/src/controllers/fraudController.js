@@ -1,0 +1,1 @@
+exports.listFraudClaims=(req,res)=>res.json([]);exports.getFraudAnalysis=(req,res)=>res.json({});exports.scoreClaim=(req,res)=>res.status(201).json({});

@@ -1,0 +1,1 @@
+exports.getSummary=async()=>({openClaims:0,pendingReview:0,highRiskClaims:0});

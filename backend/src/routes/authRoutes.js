@@ -1,0 +1,1 @@
+const r=require('express').Router();r.post('/login',(req,res)=>res.json({token:'sample'}));r.get('/me',(req,res)=>res.json({}));module.exports=r;

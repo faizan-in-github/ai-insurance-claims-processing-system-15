@@ -1,0 +1,1 @@
+import ClaimList from '../../components/claims/ClaimList';export default function ClaimsListPage(){return <ClaimList />; }

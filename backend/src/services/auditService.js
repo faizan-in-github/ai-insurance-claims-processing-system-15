@@ -1,0 +1,1 @@
+exports.record=async()=>({});exports.listAuditLogs=async()=>[];

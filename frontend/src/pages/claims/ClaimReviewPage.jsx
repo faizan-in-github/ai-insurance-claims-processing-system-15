@@ -1,0 +1,1 @@
+import ClaimReviewForm from '../../components/claims/ClaimReviewForm';export default function ClaimReviewPage(){return <ClaimReviewForm />; }

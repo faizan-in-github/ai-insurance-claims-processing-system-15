@@ -1,0 +1,1 @@
+import api from './apiClient';export const fraudService={list:()=>api.get('/fraud/claims'),get:(id)=>api.get(`/fraud/claims/${id}`),score:(id)=>api.post(`/fraud/claims/${id}/score`)};

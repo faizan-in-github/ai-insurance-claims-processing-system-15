@@ -1,0 +1,1 @@
+import api from './apiClient';export const dashboardService={summary:()=>api.get('/dashboard/summary')};

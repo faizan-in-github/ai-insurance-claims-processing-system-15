@@ -1,0 +1,1 @@
+export default function DocumentUpload(){return <form><input type='file'/><button>Upload</button></form>; }

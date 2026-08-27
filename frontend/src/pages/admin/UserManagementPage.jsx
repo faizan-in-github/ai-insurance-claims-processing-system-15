@@ -1,0 +1,1 @@
+export default function UserManagementPage(){return <div><h2>User Management</h2></div>; }

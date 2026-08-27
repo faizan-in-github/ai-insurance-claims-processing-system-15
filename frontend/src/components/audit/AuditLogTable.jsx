@@ -1,0 +1,1 @@
+export default function AuditLogTable(){return <table><tbody><tr><td>No logs</td></tr></tbody></table>; }

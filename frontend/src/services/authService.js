@@ -1,0 +1,1 @@
+import api from './apiClient';export default {login:(data)=>api.post('/auth/login',data),me:()=>api.get('/auth/me')};

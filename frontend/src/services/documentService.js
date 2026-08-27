@@ -1,0 +1,1 @@
+import api from './apiClient';export const documentService={list:(id)=>api.get(`/claims/${id}/documents`),upload:(id,d)=>api.post(`/claims/${id}/documents`,d)};

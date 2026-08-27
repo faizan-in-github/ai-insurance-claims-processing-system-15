@@ -1,0 +1,1 @@
+export default function FraudAnalysisPage(){return <div><h2>Fraud Analysis</h2></div>; }

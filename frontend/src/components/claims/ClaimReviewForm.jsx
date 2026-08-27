@@ -1,0 +1,1 @@
+export default function ClaimReviewForm(){return <form><select><option>Approve</option><option>Reject</option></select><button>Submit</button></form>; }
